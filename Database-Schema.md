@@ -5,18 +5,21 @@
 
 
 ### users
-
-### posts
-`user_id` references `users.id`
-### post_images
-`post_id` references `posts.id`
-### comments
-`user_id` references `users.id`
-`post_id` references `posts.id`
 ### products
-`user_id` references `users.id`
-### product_images
+
+
+### enrollments
+`client_id` references `users.id`
+`trainer_id` references `trainers.id`
+`inquiry_id` references `inquiries.id`
+### inquiry
+`client_id` references `users.id`
+`trainer_id` references `trainers.id`
+### memberships
+`client_id` references `users.id`
+`trainer_id` references `trainers.id`
+### carts
+`client_id` references `users.id`
 `product_id` references `products.id`
-### friends
-`user_id` references `users.id`
-`followed_user_id` references `users.id`
+
+
