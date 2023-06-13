@@ -1,5 +1,8 @@
 # MVP List
-FearFace, a FaceBook clone, is a website for users to share thoughts, stories, or photos, engage in light threats, post hauntings, and generally spread bad energy.
+IronReligion, an original gym website by Tien.
+## 0. Auth me
+* This is the login page for user to login.
+* It also has a sign up page for new users.
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
