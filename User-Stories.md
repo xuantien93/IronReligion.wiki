@@ -38,106 +38,96 @@ Welcome to the IronReligion wiki!
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-# Posts
+# Workouts
 
-### Create Posts
-* As a logged in user, I want to be able to make a new post.
-  * When I'm on the /posts and /users/:id pages:
-    * I can write and submit a new post.
-      * So that I can share my thoughts, threats and screams with my friends.
+### Workouts
+* As a logged-in user, I want to be able to create a new workout routine.
+  * When I'm on the workout routines page:
+   * I can create and submit a new workout routine.
+      * So that I can share my fitness plans and exercises with others.
 
-### Viewing Posts
-* As a logged in user, I want to be able to view a selection of the most recent posts from people I follow.
-  * When I'm on the /posts page:
-    * I can view the ten most recent posts and associated likes.
-      * So that I can read and interact with the thoughts, threats and screams of my friends.
-* As a logged in user, I want to be able to view a specific post and its associated comments and likes.
-  * When I'm on the /posts page:
-    * I can view the full content of the post, as well as the associated comments after clicked on a post.
-      * So that I can read and interact with the thoughts, threats, and screams of my friends, and add my own thoughts, threats and screams in the comments.
+### Viewing Workouts
+* As a logged-in user, I want to be able to view a selection of the most recent workout routines.
+   * When I'm on the workout routines page:
+     * I can view the most recent workout routines and associated details.
+       * So that I can explore and find inspiration from the workout routines shared by others.
 
-### Updating Posts
-* As a logged in user, I want to be able to edit my posts by clicking a menu button that displays an edit option on the associated post anywhere that post appears.
-  * When I'm on the /posts, or /users/:id/posts pages:
-    * I can click "Edit" to make permanent changes to posts I've made.
-      * So that I can fix any errors I make in my posts.
-
-### Deleting Posts
-* As a logged in user, I want to be able to delete my posts by clicking a menu button that displays a delete option on the associated post anywhere that post appears.
-  * When I'm on the /posts, or /users/:id/posts pages:
+### Updating Workouts
+* As a logged in user, I want to be able to edit my workouts by clicking a menu button that displays an edit option on the associated workout anywhere that workout appears.
+  * When I'm on the /workouts, or /users/:id/workouts pages:
+    * I can click "Edit" to make permanent changes to workouts I've made.
+      * So that I can fix any errors I make in my workouts.
+### Deleting Workouts
+* As a logged in user, I want to be able to delete my workouts by clicking a menu button that displays a delete option on the associated workout anywhere that workout appears.
+  * When I'm on the /workouts, or /users/:id/workouts pages:
     * I can click "Delete" to permanently delete a post I've made.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
+# Schedules
+### Schedules
+* As a logged-in user, I want to be able to book a class.
+  * When I'm on the schedule page:
+    * I can select a class from the available options and book a spot.
+      * So that I can secure my attendance and participate in the desired class.
+### Viewing Classes
+* As a logged-in user, I want to be able to view the classes in the schedule.
+  * When I'm on the schedule page:
+    * I can see the list of classes with their respective details, such as date, time, and instructor.
+      * So that I can plan my participation and choose the classes that suit my schedule and preferences.
+### Delete Schedules
+* As a logged-in user, I want to be able to delete a booking.
+  * When I'm on the schedule page or my bookings page:
+    * I can cancel my booking for a class that I had previously reserved.
+      * So that I can free up my spot and allow others to attend in my place if needed.
+# Carts
+### Carts
+* As a logged-in user, I want to be able to view all the products in my cart.
+  * When I'm on the cart page:
+    * I can see a list of all the products that I have added to my cart.
+      * So that I can have an overview of the items I plan to purchase.
+### Update Carts
+* As a logged-in user, I want to be able to edit the products in my cart.
+  * When I'm on the cart page:
+    * I can make changes to the quantity or other attributes of the products in my cart.
+      * So that I can adjust my purchase preferences before proceeding to checkout.
 
-# Products
-
-### Create Product
-* As a logged in user, I want to be able to make a new product by clicking 'Add new product'.
-  * When I'm on the /users/:id/products page:
-    * I can write and submit a new product.
-      * So that I can share my items I'd like to sell to any user on the platform.
-
-### Viewing Products
-* As a logged in user, I want to be able to view all my listed products.
-  * When I'm on the /users/:id page, I can click 'My products' to see /users/:id/products page:
-    * I can view all the products I've posted.
-      * So that I can review all the listings.
-* As a logged in user, I want to be able to view all products.
-  * When I'm on the /products page:
-    * I can view all the products posted by all users
-      * So that I can browse all the items shared by others
-* As a logged in user, I want to be able to view a specific product's details.
-  * When I'm on the /users/:id/products or /products page:
-    * I can view the full details of the product by clicking the product.
-      * So that I can review the details of the product
-
-### Updating Products
-* As a logged in user, I want to be able to edit my products by clicking a menu button that displays an edit option on the associated product anywhere that product appears.
-  * When I'm on the /products, or /users/:id/products pages:
-    * I can click "Edit" to make permanent changes to products I've made.
-      * So that I can fix any errors I make in my product details.
-
-### Deleting Posts
-* As a logged in user, I want to be able to delete my products by clicking a menu button that displays a delete option on the associated product anywhere that product appears.
-  * When I'm on the /products, or /users/:id/products pages:
-    * I can click "Delete" to permanently delete a product I've made.
-      * So that when I realize I shouldn't have offered this item, I can easily remove it.
-
-
-# Friends
-
-### Viewing Friends
-* As a logged-in user, I want to be able to view my list of friends.
-  * When I'm on my /users/:id page:
-    * I can see a list of my friends' usernames or profile pictures.
-      * So that I can quickly access and navigate to their profiles.
-
-### Adding Friends
-* As a logged-in user, I want to be able to add friends to my friends list.
-  * When I'm on the /users/:id page or viewing a user's profile:
-    * I can click on an "Add Friend" button to add that user to my friends list.
-      * So that I can connect and interact with other users/user's posts on the platform.
-
-### Deleting Friends
-* As a logged-in user, I want to be able to remove friends from my network.
-  * When I'm on my friends /users/:id page:
-    * I can click on a "Remove Friend" button next to a friend's name or profile.
-      * So that I can remove friends that I don't want to be connected with.
-
+# Reviews
+### Post Reviews
+* As a logged-in user, I want to be able to post reviews on products.
+  * When I'm on the product page:
+    * I can write and submit a review for a specific product.
+      * So that I can share my thoughts and feedback about the product with others.
+### Viewing Reviews
+* As a logged-in user, I want to be able to view reviews on products.
+  * When I'm on the product page:
+    * I can read and see the reviews and ratings provided by other users for that product.
+      * So that I can gather insights and make informed decisions based on the experiences of others.
+### Delete/Edit Reviews
+* As a logged-in user, I want to be able to delete and edit my own reviews.
+  * When I'm viewing a product page or my reviews page:
+    * I can delete or make changes to the reviews I have previously submitted.
+      * So that I can update my feedback or remove it if necessary.
 
 # Comments
 
 ### Viewing Comments
-* As a logged-in user, I want to be able to view comments on a specific post or page.
+* As a logged-in user, I want to be able to view comments on a specific workout or page.
   * When I'm on a /users/:id page,
-    * I can see a list of comments related to that post, including the comment author's name or profile picture and the content of the comment.
+    * I can see a list of comments related to that workout, including the comment author's name or profile picture and the content of the comment.
       * So that I can read and engage with the comments left by other users. 
 
 ### Adding Comments
 * As a logged-in user, I want to be able to add comments to a post or page.
   * When I'm on /users/:id page,
-    * I can enter my comment in a comment input field and click a "Post Comment" button to submit my comment.
-      * So that I can share my thoughts, opinions, or feedback on the post. I can even scare the people I follow with my spells
+    * I can click "Edit" to make permanent changes to comments I've made.
+      * So that I can share my thoughts, opinions, or feedback on the workout.
+
+### Editing Comments
+* As a logged-in user, I want to be able to edit comments to a post or page.
+  * When I'm on /users/:id page,
+   * I can enter my comment in a comment input field and click a "Post Comment" button to submit my comment.
+     * So that I can fix any errors I make in my comments details.
+
 
 ### Deleting Comments
 * As a logged-in user, I want to be able to delete my own comments.
