@@ -6,26 +6,26 @@ FearFace, a FaceBook clone, is a website for users to share thoughts, stories, o
 * Users can't use certain features without logging in (like generally stalking the site).
 * Logged in users are directed to the main feed which displays several recent posts from users they follow.
 * Logged out users are directed to the login/sign up page.
-## 2. Posts
-* Logged in users can post.
-* Logged in users can view all their posts on their profile.
-* Logged in users can edit and delete their own posts.
-* Logged in users can view a sampling of most recent posts from users they follow.
-## 3. Products
-* Logged in users can post a product.
-* Logged in users can edit and delete their own products.
-* Logged in users can view all their products on their product page.
-* Logged in users can view a sampling of the most recent posts.
+## 2. Workouts
+* Logged in users can create workouts.
+* Logged in users can view all their workouts on their profile.
+* Logged in users can edit and delete their own workouts.
+## 3. Carts
+* Logged in users can view all products on cart page.
+* Logged in users can edit and delete products in carts.
 ## 4. Comments
-* Logged in users can post comments on posts.
-* Logged in users can delete their own comments.
-* Logged in users can view comments on posts.
-## 5. Friends
-* Logged in users can follow other users.
-* Logged in users can unfollow users.
-* Logged in users can see a list of people they follow.
+* Logged in users can post comments on workout.
+* Logged in users can delete and edit own comments.
+* Logged in users can view comments on workout.
+## 5. Schedule
+* Logged in users can book a class.
+* Logged in users can view classes in schedule.
+* Logged in users can delete a booking.
+## 6. Reviews
+* Logged in users can post reviews on products.
+* Logged in users can delete and edit own reviews.
+* Logged in users can view reviews on products.
 ## 6. Bonus Features:
-* Logged in user can make a review on a product they don't own
-* Logged in users can search for a product
-* Logged in users can search for other users
-* Logged in users can message other users for product interest
+* Logged in user can chat with their trainers
+* Logged in users can search for classes
+* Logged in users can upload photos with AWS
