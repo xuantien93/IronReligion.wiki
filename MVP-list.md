@@ -29,3 +29,4 @@ FearFace, a FaceBook clone, is a website for users to share thoughts, stories, o
 * Logged in user can chat with their trainers
 * Logged in users can search for classes
 * Logged in users can upload photos with AWS
+* Logged in users can drag products to cart
