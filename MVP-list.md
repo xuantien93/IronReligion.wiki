@@ -13,23 +13,15 @@ IronReligion, an original gym website by Tien.
 * Logged in users can create workouts.
 * Logged in users can view all their workouts on their profile.
 * Logged in users can edit and delete their own workouts.
-## 3. Carts
-* Logged in users can view all products on cart page.
-* Logged in users can edit and delete products in carts.
-## 4. Comments
+## 3. Comments
 * Logged in users can post comments on workout.
 * Logged in users can delete and edit own comments.
 * Logged in users can view comments on workout.
-## 5. Schedule
+## 4. Schedule
 * Logged in users can book a class.
 * Logged in users can view classes in schedule.
 * Logged in users can delete a booking.
-## 6. Reviews
-* Logged in users can post reviews on products.
-* Logged in users can delete and edit own reviews.
-* Logged in users can view reviews on products.
-## 6. Bonus Features:
+## 5. Bonus Features:
 * Logged in user can chat with their trainers
 * Logged in users can search for classes
 * Logged in users can upload photos with AWS
-* Logged in users can drag products to cart
